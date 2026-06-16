@@ -1,4 +1,3 @@
-# GitHub Learning
+## Branch Practice
 
-My first GitHub repository.
-Learning Git and GitHub
+Learning Git branches and pull requests
